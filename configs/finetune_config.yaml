@@ -1,0 +1,43 @@
+# Stage 2: Individual corrections
+stage2:
+  output_dir: "checkpoints/finetune_stage2"
+  num_train_epochs: 3
+  per_device_train_batch_size: 64
+  gradient_accumulation_steps: 4
+  learning_rate: 1.0e-5
+  weight_decay: 0.01
+  warmup_steps: 500
+  lr_scheduler_type: "cosine"
+  bf16: true
+  logging_steps: 50
+  save_steps: 2000
+
+# Stage 3: Context misspelling
+stage3:
+  output_dir: "checkpoints/finetune_stage3"
+  num_train_epochs: 2
+  per_device_train_batch_size: 32
+  gradient_accumulation_steps: 8
+  learning_rate: 1.0e-5
+  weight_decay: 0.01
+  warmup_steps: 500
+  lr_scheduler_type: "cosine"
+  bf16: true
+  logging_steps: 50
+  save_steps: 2000
+  seq_length: 512
+
+# Stage 4: Informal/conversational finetuning
+stage4:
+  output_dir: "checkpoints/finetune_stage4"
+  num_train_epochs: 2
+  per_device_train_batch_size: 32
+  gradient_accumulation_steps: 8
+  learning_rate: 1.0e-5
+  weight_decay: 0.01
+  warmup_steps: 500
+  lr_scheduler_type: "cosine"
+  bf16: true
+  logging_steps: 50
+  save_steps: 2000
+  seq_length: 512

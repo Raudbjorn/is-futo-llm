@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "is-futo-llm"
+version = "0.1.0"
+description = "Icelandic language model for the FUTO keyboard"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1.0",
+    "transformers>=4.36",
+    "sentencepiece>=0.2.0",
+    "datasets>=2.14",
+    "gguf>=0.6",
+    "accelerate",
+    "pyyaml",
+    "tqdm",
+    "numpy",
+    "lxml",
+]
+
+[project.optional-dependencies]
+train = [
+    "flash-attn>=2.0",
+    "wandb",
+]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
