@@ -1,0 +1,9 @@
+vocab_size: 15008
+hidden_size: 512
+intermediate_size: 1024
+num_hidden_layers: 10
+num_attention_heads: 8
+max_position_embeddings: 512
+tie_word_embeddings: true
+hidden_act: "silu"
+rms_norm_eps: 1.0e-5

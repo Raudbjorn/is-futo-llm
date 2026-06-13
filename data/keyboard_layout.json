@@ -1,0 +1,13 @@
+{
+  "name": "Icelandic QWERTY",
+  "language": "is",
+  "rows": [
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "ð"],
+    ["a", "s", "d", "f", "g", "h", "j", "k", "l", "æ", "ö"],
+    ["z", "x", "c", "v", "b", "n", "m", "þ"]
+  ],
+  "key_width": 1.0,
+  "key_height": 1.0,
+  "row_offsets": [0.0, 0.25, 0.75],
+  "comment": "Standard Icelandic FUTO keyboard layout with ð, þ, æ, ö on dedicated keys"
+}

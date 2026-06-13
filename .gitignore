@@ -1,0 +1,16 @@
+data/raw/
+data/processed/
+*.gguf
+*.model
+checkpoints/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+wandb/
+*.pt
+*.bin
+*.safetensors
+.env
